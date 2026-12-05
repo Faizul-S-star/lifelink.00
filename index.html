@@ -1,0 +1,1800 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <meta content="web_standard" name="shell-type" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <style>
+    @layer base {
+
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+
+      main>:first-child {
+        margin-top: 0 !important;
+      }
+
+      main>:last-child {
+        margin-bottom: 0 !important;
+      }
+    }
+
+    ::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script
+    id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "outline": "#906f6d", "primary-fixed": "#ffdad7", "tertiary-fixed-dim": "#77daa8", "on-secondary-container": "#4b607d", "on-secondary-fixed": "#031c36", "error": "#ba1a1a", "on-tertiary": "#ffffff", "secondary-container": "#c5dcfd", "tertiary-fixed": "#93f6c3", "on-primary-fixed": "#410005", "on-tertiary-container": "#d4ffe4", "secondary-fixed": "#d3e4ff", "surface-dim": "#cbdbf5", "surface-bright": "#f8f9ff", "surface-container-low": "#eff4ff", "on-primary-fixed-variant": "#930017", "on-primary": "#ffffff", "inverse-surface": "#213145", "inverse-on-surface": "#eaf1ff", "surface-container": "#e5eeff", "on-secondary": "#ffffff", "error-container": "#ffdad6", "surface-container-high": "#dce9ff", "surface-tint": "#bf0423", "on-primary-container": "#fff2f1", "background": "#f8f9ff", "on-error-container": "#93000a", "primary": "#b3001f", "on-surface": "#0b1c30", "on-surface-variant": "#5c403e", "surface": "#f8f9ff", "tertiary-container": "#078056", "surface-variant": "#d3e4fe", "surface-container-lowest": "#ffffff", "secondary": "#4a607c", "on-tertiary-fixed-variant": "#005235", "secondary-fixed-dim": "#b2c8e9", "surface-container-highest": "#d3e4fe", "on-background": "#0b1c30", "on-secondary-fixed-variant": "#334863", "primary-container": "#d92332", "outline-variant": "#e5bdba", "primary-fixed-dim": "#ffb3af", "inverse-primary": "#ffb3af", "on-error": "#ffffff", "tertiary": "#006542", "on-tertiary-fixed": "#002113" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xs": "0.25rem", "margin": "2rem", "gutter": "1.5rem", "gutter-mobile": "1rem", "space-xl": "2.5rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "space-md": "1rem", "margin-mobile": "1rem" }, fontFamily: { "body-md": ["Inter"], "headline-lg-mobile": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-xl-mobile": ["Plus Jakarta Sans"], "headline-xl": ["Plus Jakarta Sans"], "label-sm": ["Inter"], "headline-sm": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "body-lg": ["Inter"], "label-lg": ["Inter"], "body-sm": ["Inter"], "label-md": ["Inter"] }, fontSize: { "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "headline-lg-mobile": ["26px", { "lineHeight": "34px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-lg": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-xl-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700" }], "headline-xl": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "500" }], "headline-sm": ["20px", { "lineHeight": "28px", "letterSpacing": "0", "fontWeight": "600" }], "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "body-sm": ["14px", { "lineHeight": "20px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }] } } } }</script>
+  <style id="lifelink-theme-vars">
+    :root {
+      --ll-primary: #D92332;
+      --ll-secondary: #142B45;
+      --ll-bg: #FFFFFF;
+      --ll-text: #142B45;
+      --ll-btn: #D92332;
+      --ll-navbar: #FFFFFF;
+      --ll-card: #FFFFFF;
+      --ll-accent: #FFF0F1;
+    }
+
+    body.ll-custom-theme {
+      background-color: var(--ll-bg) !important;
+      color: var(--ll-text) !important;
+    }
+
+    body.ll-custom-theme main.bg-surface,
+    body.ll-custom-theme .bg-surface {
+      background-color: var(--ll-bg) !important;
+    }
+
+    body.ll-custom-theme header {
+      background-color: var(--ll-navbar) !important;
+    }
+
+    body.ll-custom-theme .bg-surface-container-lowest {
+      background-color: var(--ll-card) !important;
+    }
+
+    body.ll-custom-theme .bg-surface-container-low,
+    body.ll-custom-theme .bg-on-primary-container {
+      background-color: var(--ll-accent) !important;
+    }
+
+    body.ll-custom-theme .text-on-surface {
+      color: var(--ll-text) !important;
+    }
+
+    body.ll-custom-theme .text-primary {
+      color: var(--ll-primary) !important;
+    }
+
+    body.ll-custom-theme .text-secondary,
+    body.ll-custom-theme .text-on-surface-variant {
+      color: var(--ll-secondary) !important;
+    }
+
+    body.ll-custom-theme .bg-primary-container {
+      background-color: var(--ll-btn) !important;
+    }
+
+    body.ll-custom-theme .accent-primary-container {
+      accent-color: var(--ll-btn) !important;
+    }
+
+    /* Keep Theme Modal crisp and independent */
+    #theme-customizer-modal .ll-modal-surface {
+      background-color: #ffffff !important;
+      color: #0b1c30 !important;
+    }
+
+    #theme-customizer-modal .ll-modal-muted {
+      color: #4a607c !important;
+    }
+  </style>
+</head>
+
+<body class="bg-surface font-body-md text-on-surface">
+  <header class="fixed top-0 w-full z-50 bg-surface/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(20,43,69,0.06)]">
+    <div class="h-20 max-w-7xl mx-auto px-margin-mobile lg:px-margin flex items-center justify-between gap-gutter"><a
+        class="flex items-center gap-2" href="#overview"><img alt="LifeLink" class="h-9 w-auto object-contain"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9YXQ_PQJQ7YNUm9-oNOvMvAQQ6t8y1GpCYR8bq-97pTMzvRBS8pkguRGhKZ1hyDKGP1Kt_o1ty3VceUbxW5hAC3TKXMz1-8Fryw7pApa9wZF8L3RYCv-u0fANCf78cX02DwkeUqDzQ3nW91O67rnIT7jn3TeViCAt1lVzEX4wSTzjLyXfQ_3fT4l-4AVauNkSH9hu5edTGNDoPxNb1KWvxm0CdMvm2oMp0HBfSdiyfW4OXi_0EtjV" /></a>
+      <nav class="hidden md:flex items-center gap-space-lg" data-active-classes="text-primary font-bold"><a
+          aria-current="page" class="transition-colors text-primary font-bold" data-path="lifelink-portal"
+          href="#overview">Overview</a><a
+          class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+          data-path="find-donors" href="#find-donors">Find Donors</a><a
+          class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+          data-path="medicine-safety" href="#medicine-safety">Medicine Safety</a><a
+          class="font-label-lg text-label-lg text-on-surface-variant hover:text-on-surface transition-colors"
+          data-path="blood-cancer-hub" href="#blood-cancer-hub">Blood Cancer Hub</a></nav>
+      <div class="flex items-center gap-space-md"><button aria-label="Customize Theme"
+          class="px-3 py-2 rounded-lg bg-surface-container text-on-surface hover:text-primary hover:bg-surface-container-high transition-colors font-label-md text-label-md font-semibold flex items-center gap-1.5 shadow-sm cursor-pointer"
+          id="open-theme-modal-btn" type="button"><span
+            class="material-symbols-outlined text-base text-primary">palette</span><span
+            class="hidden sm:inline">Customize Theme</span></button>
+        <div class="relative group" id="login-role-dropdown"><button aria-expanded="false" aria-haspopup="true"
+            class="px-3.5 py-2 rounded-lg bg-surface-container text-on-surface hover:text-primary hover:bg-surface-container-high transition-colors font-label-md text-label-md font-semibold flex items-center gap-1.5 shadow-sm cursor-pointer"
+            type="button"><span class="material-symbols-outlined text-base">login</span><span>Login</span><span
+              class="material-symbols-outlined text-sm transition-transform duration-200 group-hover:rotate-180 text-secondary">expand_more</span></button>
+          <div
+            class="absolute right-0 top-full pt-2 w-72 hidden group-hover:block group-focus-within:block z-50 transition-all">
+            <div
+              class="bg-surface-container-lowest rounded-xl shadow-xl p-2 flex flex-col gap-1 border border-secondary/20">
+              <div class="px-3 py-1.5 border-b border-secondary/10 flex items-center justify-between"><span
+                  class="font-label-sm text-label-sm uppercase tracking-wider text-secondary font-semibold">Select
+                  Platform Role</span><span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span>
+              </div><a
+                class="p-2.5 rounded-lg hover:bg-surface-container-low transition-colors flex items-start gap-2.5 group/item"
+                href="/login/donor" rel="noopener noreferrer" target="_blank">
+                <div
+                  class="w-8 h-8 rounded-lg bg-on-primary-container text-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-base">volunteer_activism</span></div>
+                <div class="flex flex-col">
+                  <div class="flex items-center gap-1.5"><span
+                      class="font-label-md text-label-md font-bold text-on-surface group-hover/item:text-primary transition-colors">Donor
+                      Portal</span><span
+                      class="px-1.5 py-0.5 rounded bg-on-primary-container text-primary text-[10px] font-bold">Verified</span>
+                  </div><span class="font-body-sm text-label-sm text-secondary">Blood, Platelet &amp; Stem Cell
+                    Donors</span>
+                </div>
+              </a><a
+                class="p-2.5 rounded-lg hover:bg-surface-container-low transition-colors flex items-start gap-2.5 group/item"
+                href="/login/patient" rel="noopener noreferrer" target="_blank">
+                <div
+                  class="w-8 h-8 rounded-lg bg-surface-container text-secondary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-base">patient_list</span></div>
+                <div class="flex flex-col">
+                  <div class="flex items-center gap-1.5"><span
+                      class="font-label-md text-label-md font-bold text-on-surface group-hover/item:text-primary transition-colors">Patient
+                      / Attendant</span></div><span class="font-body-sm text-label-sm text-secondary">Requisition status
+                    &amp; support desk</span>
+                </div>
+              </a><a
+                class="p-2.5 rounded-lg hover:bg-surface-container-low transition-colors flex items-start gap-2.5 group/item"
+                href="/login/hospital" rel="noopener noreferrer" target="_blank">
+                <div
+                  class="w-8 h-8 rounded-lg bg-secondary/20 text-on-surface flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-base">local_hospital</span></div>
+                <div class="flex flex-col">
+                  <div class="flex items-center gap-1.5"><span
+                      class="font-label-md text-label-md font-bold text-on-surface group-hover/item:text-primary transition-colors">Hospital
+                      &amp; Blood Bank</span><span
+                      class="px-1.5 py-0.5 rounded bg-surface-container text-secondary text-[10px] font-bold">Clinical</span>
+                  </div><span class="font-body-sm text-label-sm text-secondary">Inventory dispatch &amp; forensic
+                    triage</span>
+                </div>
+              </a><a
+                class="p-2.5 rounded-lg hover:bg-surface-container-low transition-colors flex items-start gap-2.5 group/item"
+                href="/login/admin" rel="noopener noreferrer" target="_blank">
+                <div
+                  class="w-8 h-8 rounded-lg bg-inverse-surface text-surface-bright flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-base">admin_panel_settings</span></div>
+                <div class="flex flex-col">
+                  <div class="flex items-center gap-1.5"><span
+                      class="font-label-md text-label-md font-bold text-on-surface group-hover/item:text-primary transition-colors">Administrator</span><span
+                      class="px-1.5 py-0.5 rounded bg-tertiary-fixed text-tertiary text-[10px] font-bold">Gov</span>
+                  </div><span class="font-body-sm text-label-sm text-secondary">National governance &amp; grid
+                    relay</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div><a
+          class="inline-flex items-center justify-center px-space-md py-space-sm rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors shadow-[0_2px_6px_rgba(217,35,50,0.25)]"
+          href="#emergency-request" rel="noopener noreferrer" target="_blank"><span
+            class="material-symbols-outlined mr-space-xs text-base">crisis_alert</span><span>Emergency
+            Request</span></a><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary-fixed"
+          src="https://lh3.googleusercontent.com/aida/ALJJyrAVhrnYcj50-jXCh2rPSY0_PNDPMb9IPinuIBUX1HRustLZsCiNsGr_k-RR-UAwDVYAbEywDZd6fo-QxcWe8uTcDoKsvTDRA_hA_Q_dUMye6aZCJa1hgJBIl6EzUNE4eF0bCu4khyIzUE7FheLeLHfgeO1dwQjoeNIFrL6vKn4DlNHNFcIXbxqHXDe_A457Qcyg7q4EccYeGWcOMsinpicPhAGCPontOWyNO4PrWSDgPEylXpqyC2hX5TM" />
+      </div>
+    </div>
+  </header>
+  <main class="w-full pt-20 bg-surface min-h-screen">
+    <div class="flex flex-col w-full">
+      <!-- IN-PAGE STICKY ANCHOR NAVIGATION BAR -->
+      <div class="sticky top-20 z-40 w-full bg-surface-container-lowest/95 backdrop-blur-md shadow-sm">
+        <div
+          class="max-w-7xl mx-auto px-margin-mobile lg:px-margin py-3 flex items-center justify-between overflow-x-auto gap-space-md">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-tertiary-container animate-pulse"></span>
+            <span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary">Grid Status: Online
+              (Standby)</span>
+          </div>
+          <div class="flex items-center gap-space-sm whitespace-nowrap">
+            <a class="px-3 py-1.5 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors flex items-center gap-1.5"
+              href="#overview">
+              <span class="material-symbols-outlined text-sm text-primary">dashboard</span>
+              Overview &amp; Action
+            </a>
+            <a class="px-3 py-1.5 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors flex items-center gap-1.5"
+              href="#find-donors">
+              <span class="material-symbols-outlined text-sm text-primary">person_search</span>
+              Donor Finder
+            </a>
+            <a class="px-3 py-1.5 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors flex items-center gap-1.5"
+              href="#medicine-safety">
+              <span class="material-symbols-outlined text-sm text-primary">verified</span>
+              Medicine Safety
+            </a>
+            <a class="px-3 py-1.5 rounded-lg bg-surface-container text-on-surface font-label-md text-label-md hover:bg-surface-container-high transition-colors flex items-center gap-1.5"
+              href="#blood-cancer">
+              <span class="material-symbols-outlined text-sm text-primary">biotech</span>
+              Stem Cell Hub
+            </a>
+          </div>
+          <div class="hidden lg:flex items-center gap-2 text-secondary font-label-sm text-label-sm">
+            <span class="material-symbols-outlined text-sm text-primary">shield</span>
+            Zero-Latency Direct Routing
+          </div>
+        </div>
+      </div>
+      <!-- SECTION 1: HOMEPAGE & ACTION CENTER -->
+      <section class="w-full py-space-xl scroll-mt-28" id="overview">
+        <div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin flex flex-col gap-space-xl">
+          <!-- HERO CONTENT & DISPATCH BOARD BANTO -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-stretch">
+            <!-- Left Hero Column (7 Cols) -->
+            <div
+              class="lg:col-span-7 flex flex-col justify-between bg-surface-container-lowest p-space-lg lg:p-space-xl rounded-xl shadow-sm">
+              <div class="flex flex-col gap-space-md">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-on-primary-container w-fit">
+                  <span class="material-symbols-outlined text-primary text-sm">health_and_safety</span>
+                  <span
+                    class="font-label-sm text-label-sm text-primary uppercase tracking-widest font-semibold">National
+                    Lifeline Dispatch</span>
+                </div>
+                <h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight leading-tight">
+                  Your One Donation Can Give Someone Another Tomorrow.
+                </h1>
+                <p class="font-body-lg text-body-lg text-secondary max-w-xl">
+                  Connect with verified blood donors, support cancer patients and help build a safer healthcare
+                  community. Fully coordinated zero-latency healthcare access.
+                </p>
+              </div>
+              <!-- Primary Hero Actions -->
+              <div class="pt-space-lg flex flex-wrap items-center gap-space-sm">
+                <a class="px-space-md py-3 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-all shadow-md flex items-center gap-2"
+                  href="#find-donors">
+                  <span class="material-symbols-outlined text-base">search</span>
+                  Find a Blood Donor
+                </a>
+                <a class="px-space-md py-3 rounded-lg bg-inverse-surface text-on-tertiary font-label-lg text-label-lg hover:bg-secondary transition-all flex items-center gap-2"
+                  href="/register-donor" rel="noopener noreferrer" target="_blank">
+                  <span class="material-symbols-outlined text-base">volunteer_activism</span>
+                  Become a Donor
+                </a>
+                <a class="px-space-md py-3 rounded-lg bg-error text-on-error font-label-lg text-label-lg hover:opacity-95 transition-all flex items-center gap-2"
+                  href="/request-blood" rel="noopener noreferrer" target="_blank">
+                  <span class="material-symbols-outlined text-base">emergency</span>
+                  Urgent Blood Request
+                </a>
+                <a class="px-space-md py-3 rounded-lg bg-surface-container text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high transition-colors flex items-center gap-2"
+                  href="#medicine-safety">
+                  <span class="material-symbols-outlined text-base">report_problem</span>
+                  Report Unsafe Medicine
+                </a>
+              </div>
+              <!-- Institutional Trust Marker -->
+              <div
+                class="mt-space-lg pt-space-md bg-surface-container-low rounded-lg p-space-sm flex items-center justify-between gap-space-sm">
+                <div class="flex items-center gap-space-sm">
+                  <span class="material-symbols-outlined text-primary text-xl">verified_user</span>
+                  <span class="font-label-sm text-label-sm text-secondary">Authorized by Central Medical Directorate
+                    &amp; National Transfusion Grid</span>
+                </div>
+                <span class="font-label-sm text-label-sm text-tertiary font-semibold uppercase">Encrypted Relay</span>
+              </div>
+            </div>
+            <!-- Right Hero Column: Real-Time Critical Dispatch Board (5 Cols) -->
+            <div
+              class="lg:col-span-5 flex flex-col bg-inverse-surface text-inverse-on-surface rounded-xl p-space-lg justify-between shadow-xl">
+              <div class="flex flex-col gap-space-md">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-tertiary-fixed animate-ping"></span>
+                    <span class="font-headline-sm text-headline-sm text-surface-bright font-bold">Live Critical
+                      Board</span>
+                  </div>
+                  <span class="px-2.5 py-1 rounded bg-secondary text-surface-bright font-label-sm text-label-sm">Sector:
+                    All</span>
+                </div>
+                <p class="font-body-sm text-body-sm text-surface-container-high">
+                  Real-time synchronization with intensive care units, emergency airlifts, and municipal blood banks.
+                </p>
+                <!-- Metrics Counters: Zeroed States -->
+                <div class="grid grid-cols-2 gap-space-sm pt-space-sm">
+                  <div class="p-space-sm rounded-lg bg-secondary/30 flex flex-col">
+                    <span class="font-headline-xl text-headline-xl text-surface-bright font-bold">0</span>
+                    <span class="font-label-sm text-label-sm text-surface-dim uppercase tracking-wider">Active
+                      Dispatches</span>
+                  </div>
+                  <div class="p-space-sm rounded-lg bg-secondary/30 flex flex-col">
+                    <span class="font-headline-xl text-headline-xl text-surface-bright font-bold">0</span>
+                    <span class="font-label-sm text-label-sm text-surface-dim uppercase tracking-wider">Verified
+                      Requests</span>
+                  </div>
+                  <div class="p-space-sm rounded-lg bg-secondary/30 flex flex-col">
+                    <span class="font-headline-xl text-headline-xl text-primary-fixed font-bold">0</span>
+                    <span class="font-label-sm text-label-sm text-surface-dim uppercase tracking-wider">Critical
+                      Shortages</span>
+                  </div>
+                  <div class="p-space-sm rounded-lg bg-secondary/30 flex flex-col">
+                    <span class="font-headline-xl text-headline-xl text-tertiary-fixed font-bold">0</span>
+                    <span class="font-label-sm text-label-sm text-surface-dim uppercase tracking-wider">Queue
+                      Items</span>
+                  </div>
+                </div>
+                <!-- Standby Notification -->
+                <div class="mt-space-sm p-3 rounded-lg bg-secondary/20 flex items-center gap-space-sm">
+                  <span class="material-symbols-outlined text-surface-dim text-lg">sync</span>
+                  <span class="font-label-md text-label-md text-surface-container-high">Waiting for live requisition
+                    feeds. Standby protocols enabled.</span>
+                </div>
+              </div>
+              <!-- Quick Telemetry Status -->
+              <div
+                class="mt-space-md pt-space-sm bg-secondary/10 p-space-sm rounded flex items-center justify-between text-surface-dim font-label-sm text-label-sm">
+                <span>Latency: 0 ms</span>
+                <span>Channel: Direct Encrypted</span>
+                <span>Nodes: Active (0 Load)</span>
+              </div>
+            </div>
+          </div>
+          <!-- 4 QUICK ACTION TILES -->
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+            <!-- Tile 1 -->
+            <a class="group p-space-md rounded-xl bg-surface-container-lowest hover:bg-on-primary-container transition-all shadow-sm flex flex-col justify-between"
+              href="#find-donors">
+              <div class="flex items-center justify-between">
+                <span
+                  class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+                  <span class="material-symbols-outlined">person_search</span>
+                </span>
+                <span
+                  class="material-symbols-outlined text-secondary group-hover:text-primary transition-colors">arrow_downward</span>
+              </div>
+              <div class="mt-space-lg flex flex-col gap-1">
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Search Donors</h3>
+                <p class="font-body-sm text-body-sm text-secondary">Locate compatible whole blood, platelet (SDP), and
+                  stem cell profiles instantaneously.</p>
+              </div>
+            </a>
+            <!-- Tile 2 -->
+            <a class="group p-space-md rounded-xl bg-surface-container-lowest hover:bg-on-primary-container transition-all shadow-sm flex flex-col justify-between"
+              href="/request-blood" rel="noopener noreferrer" target="_blank">
+              <div class="flex items-center justify-between">
+                <span
+                  class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+                  <span class="material-symbols-outlined">crisis_alert</span>
+                </span>
+                <span
+                  class="material-symbols-outlined text-secondary group-hover:text-primary transition-colors">open_in_new</span>
+              </div>
+              <div class="mt-space-lg flex flex-col gap-1">
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Request Blood &amp; SDP</h3>
+                <p class="font-body-sm text-body-sm text-secondary">Initiate hospital-accredited rapid requests with
+                  cold-chain transport integration.</p>
+              </div>
+            </a>
+            <!-- Tile 3 -->
+            <a class="group p-space-md rounded-xl bg-surface-container-lowest hover:bg-on-primary-container transition-all shadow-sm flex flex-col justify-between"
+              href="/register-donor" rel="noopener noreferrer" target="_blank">
+              <div class="flex items-center justify-between">
+                <span
+                  class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+                  <span class="material-symbols-outlined">badge</span>
+                </span>
+                <span
+                  class="material-symbols-outlined text-secondary group-hover:text-primary transition-colors">open_in_new</span>
+              </div>
+              <div class="mt-space-lg flex flex-col gap-1">
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Become a Verified Donor</h3>
+                <p class="font-body-sm text-body-sm text-secondary">Enter the national donor bank under strict anonymity
+                  with complete privacy controls.</p>
+              </div>
+            </a>
+            <!-- Tile 4 -->
+            <a class="group p-space-md rounded-xl bg-surface-container-lowest hover:bg-on-primary-container transition-all shadow-sm flex flex-col justify-between"
+              href="#medicine-safety">
+              <div class="flex items-center justify-between">
+                <span
+                  class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+                  <span class="material-symbols-outlined">medication_liquid</span>
+                </span>
+                <span
+                  class="material-symbols-outlined text-secondary group-hover:text-primary transition-colors">arrow_downward</span>
+              </div>
+              <div class="mt-space-lg flex flex-col gap-1">
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Report Suspected Drug</h3>
+                <p class="font-body-sm text-body-sm text-secondary">Submit counterfeit, substandard, or mislabeled
+                  formulations for immediate lab triage.</p>
+              </div>
+            </a>
+          </div>
+          <!-- BLOOD GROUP EXPLORER & COMPATIBILITY MATRIX -->
+          <div
+            class="p-space-lg lg:p-space-xl rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+              <div>
+                <span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Clinical
+                  Transfusion Explorer</span>
+                <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Blood Group Compatibility Matrix
+                </h2>
+                <p class="font-body-sm text-body-sm text-secondary mt-1">Select an antigen type to preview give/receive
+                  protocols and standby inventory.</p>
+              </div>
+              <div
+                class="flex items-center gap-2 bg-on-primary-container px-3 py-1.5 rounded-lg text-primary font-label-md text-label-md">
+                <span class="material-symbols-outlined text-sm">groups</span>
+                <span>Total Standby Donors: 0</span>
+              </div>
+            </div>
+            <!-- Interactive Blood Group Selector Buttons -->
+            <div class="grid grid-cols-4 sm:grid-cols-8 gap-space-sm" id="bg-selector-grid">
+              <button
+                class="bg-btn px-4 py-3 rounded-lg bg-primary-container text-on-primary font-headline-sm text-headline-sm font-bold shadow-sm transition-all text-center"
+                onclick="selectBloodGroup('O-')" type="button">O-</button>
+              <button
+                class="bg-btn px-4 py-3 rounded-lg bg-surface-container text-on-surface font-headline-sm text-headline-sm font-bold hover:bg-surface-container-high transition-all text-center"
+                onclick="selectBloodGroup('O+')" type="button">O+</button>
+              <button
+                class="bg-btn px-4 py-3 rounded-lg bg-surface-container text-on-surface font-headline-sm text-headline-sm font-bold hover:bg-surface-container-high transition-all text-center"
+                onclick="selectBloodGroup('A-')" type="button">A-</button>
+              <button
+                class="bg-btn px-4 py-3 rounded-lg bg-surface-container text-on-surface font-headline-sm text-headline-sm font-bold hover:bg-surface-container-high transition-all text-center"
+                onclick="selectBloodGroup('A+')" type="button">A+</button>
+              <button
+                class="bg-btn px-4 py-3 rounded-lg bg-surface-container text-on-surface font-headline-sm text-headline-sm font-bold hover:bg-surface-container-high transition-all text-center"
+                onclick="selectBloodGroup('B-')" type="button">B-</button>
+              <button
+                class="bg-btn px-4 py-3 rounded-lg bg-surface-container text-on-surface font-headline-sm text-headline-sm font-bold hover:bg-surface-container-high transition-all text-center"
+                onclick="selectBloodGroup('B+')" type="button">B+</button>
+              <button
+                class="bg-btn px-4 py-3 rounded-lg bg-surface-container text-on-surface font-headline-sm text-headline-sm font-bold hover:bg-surface-container-high transition-all text-center"
+                onclick="selectBloodGroup('AB-')" type="button">AB-</button>
+              <button
+                class="bg-btn px-4 py-3 rounded-lg bg-surface-container text-on-surface font-headline-sm text-headline-sm font-bold hover:bg-surface-container-high transition-all text-center"
+                onclick="selectBloodGroup('AB+')" type="button">AB+</button>
+            </div>
+            <!-- Compatibility Detail Card -->
+            <div class="p-space-lg rounded-xl bg-surface-container-low grid grid-cols-1 md:grid-cols-3 gap-space-lg"
+              id="bg-detail-card">
+              <div class="flex flex-col gap-1">
+                <span class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Active Selection</span>
+                <div class="flex items-baseline gap-2">
+                  <span class="font-headline-xl text-headline-xl text-primary font-bold" id="selected-bg-title">O
+                    Negative (O-)</span>
+                </div>
+                <span class="font-body-sm text-body-sm text-secondary" id="selected-bg-desc">Universal Red Cell Donor.
+                  Essential for emergency surgical units prior to cross-matching.</span>
+                <div class="mt-2 inline-flex items-center gap-1.5 text-primary font-label-sm text-label-sm font-bold">
+                  <span class="material-symbols-outlined text-sm">schedule</span>
+                  <span>0 Donors on standby in current sector</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-2 p-space-sm rounded-lg bg-surface-container-lowest">
+                <div class="flex items-center gap-2 text-tertiary">
+                  <span class="material-symbols-outlined text-lg">check_circle</span>
+                  <span class="font-label-md text-label-md font-bold uppercase">Can Donate Red Cells To</span>
+                </div>
+                <p class="font-body-md text-body-md font-semibold text-on-surface" id="can-donate-text">All Groups
+                  (Universal Red Cell Donor: O-, O+, A-, A+, B-, B+, AB-, AB+)</p>
+              </div>
+              <div class="flex flex-col gap-2 p-space-sm rounded-lg bg-surface-container-lowest">
+                <div class="flex items-center gap-2 text-primary">
+                  <span class="material-symbols-outlined text-lg">bloodtype</span>
+                  <span class="font-label-md text-label-md font-bold uppercase">Can Receive Red Cells From</span>
+                </div>
+                <p class="font-body-md text-body-md font-semibold text-on-surface" id="can-receive-text">O- Only (Strict
+                  match required to prevent acute hemolytic transfusion reaction)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION 2: VERIFIED DONOR FINDER -->
+      <section class="w-full py-space-xl bg-surface-container-low scroll-mt-28" id="find-donors">
+        <div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin flex flex-col gap-space-lg">
+          <!-- Section Header -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+            <div>
+              <span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Module 02 //
+                Precision Matching</span>
+              <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Find Verified Blood &amp; Platelet
+                Donors</h2>
+              <p class="font-body-sm text-body-sm text-secondary mt-1">Locate accredited donors cleared under National
+                Blood Transfusion Council regulations.</p>
+            </div>
+            <div class="flex items-center gap-2 text-secondary font-label-md text-label-md">
+              <span class="material-symbols-outlined text-tertiary text-lg">lock</span>
+              <span>Zero-Contact Data Anonymization Active</span>
+            </div>
+          </div>
+          <!-- FILTER CONTROLS BAR -->
+          <div class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+            <!-- Blood Group Filter Pills -->
+            <div class="flex flex-col gap-2">
+              <label class="font-label-sm text-label-sm text-secondary uppercase font-semibold">Select Target Blood
+                Group</label>
+              <div class="flex flex-wrap items-center gap-2">
+                <button
+                  class="px-4 py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-bold"
+                  type="button">All Groups</button>
+                <button
+                  class="px-3 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md"
+                  type="button">O+</button>
+                <button
+                  class="px-3 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md"
+                  type="button">O-</button>
+                <button
+                  class="px-3 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md"
+                  type="button">A+</button>
+                <button
+                  class="px-3 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md"
+                  type="button">A-</button>
+                <button
+                  class="px-3 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md"
+                  type="button">B+</button>
+                <button
+                  class="px-3 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md"
+                  type="button">B-</button>
+                <button
+                  class="px-3 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md"
+                  type="button">AB+</button>
+                <button
+                  class="px-3 py-2 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface font-label-md text-label-md"
+                  type="button">AB-</button>
+              </div>
+            </div>
+            <!-- Geo & Component Filters -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-space-md items-center">
+              <div class="md:col-span-4 flex flex-col gap-1">
+                <label class="font-label-sm text-label-sm text-secondary font-semibold">Metropolitan Region &amp; PIN
+                  Code</label>
+                <div class="relative">
+                  <span
+                    class="material-symbols-outlined absolute left-3 top-3 text-secondary text-base">location_on</span>
+                  <input
+                    class="w-full pl-9 pr-3 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container"
+                    placeholder="Enter PIN / Location" type="text" />
+                </div>
+              </div>
+              <div class="md:col-span-3 flex flex-col gap-1">
+                <div class="flex items-center justify-between">
+                  <label class="font-label-sm text-label-sm text-secondary font-semibold">Search Radius</label>
+                  <span class="font-label-sm text-label-sm text-primary font-bold">25 km</span>
+                </div>
+                <input
+                  class="w-full h-2 bg-surface-container rounded-lg appearance-none cursor-pointer accent-primary-container"
+                  max="50" min="5" type="range" value="25" />
+              </div>
+              <div class="md:col-span-3 flex flex-col gap-1">
+                <label class="font-label-sm text-label-sm text-secondary font-semibold">Required Component</label>
+                <select
+                  class="w-full px-3 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container">
+                  <option>Whole Blood (Concentrate)</option>
+                  <option>Single Donor Platelets (SDP Apheresis)</option>
+                  <option>Bone Marrow / Peripheral Stem Cells</option>
+                  <option>Fresh Frozen Plasma (FFP)</option>
+                </select>
+              </div>
+              <div class="md:col-span-2 flex items-end">
+                <button
+                  class="w-full py-2.5 rounded-lg bg-inverse-surface hover:bg-secondary text-surface-bright font-label-md text-label-md font-bold transition-colors flex items-center justify-center gap-1.5"
+                  type="button">
+                  <span class="material-symbols-outlined text-sm">filter_alt</span>
+                  Filter Grid
+                </button>
+              </div>
+            </div>
+          </div>
+          <!-- METRICS RIBBON (RESET TO ZERO) -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-space-sm">
+            <div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-space-sm">
+              <div class="w-10 h-10 rounded-lg bg-on-primary-container text-primary flex items-center justify-center">
+                <span class="material-symbols-outlined">person_search</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline-md text-headline-md font-bold text-on-surface">0</span>
+                <span class="font-label-sm text-label-sm text-secondary">Verified Active Donors Found</span>
+              </div>
+            </div>
+            <div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-space-sm">
+              <div class="w-10 h-10 rounded-lg bg-surface-container text-secondary flex items-center justify-center">
+                <span class="material-symbols-outlined">near_me</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline-md text-headline-md font-bold text-on-surface">0.0 km</span>
+                <span class="font-label-sm text-label-sm text-secondary">Nearest Distance</span>
+              </div>
+            </div>
+            <div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-space-sm">
+              <div class="w-10 h-10 rounded-lg bg-surface-container text-secondary flex items-center justify-center">
+                <span class="material-symbols-outlined">timer</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline-md text-headline-md font-bold text-on-surface">0 mins</span>
+                <span class="font-label-sm text-label-sm text-secondary">Response Time</span>
+              </div>
+            </div>
+            <div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-space-sm">
+              <div class="w-10 h-10 rounded-lg bg-tertiary-fixed text-tertiary flex items-center justify-center">
+                <span class="material-symbols-outlined">shield</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline-md text-headline-md font-bold text-tertiary">100%</span>
+                <span class="font-label-sm text-label-sm text-secondary">Privacy &amp; Relay Shield</span>
+              </div>
+            </div>
+          </div>
+          <!-- DONOR REGISTRY DIRECTORY (ANONYMIZED IDS ONLY - NO PERSONAL NAMES) -->
+          <div class="flex flex-col gap-space-sm">
+            <!-- Header & Pagination Indicator -->
+            <div class="flex items-center justify-between px-2">
+              <span class="font-label-sm text-label-sm text-secondary">Page 1 of 1 (0 Donors registered in selected
+                filter)</span>
+              <span class="font-label-sm text-label-sm text-primary font-semibold">Showing 0 matching profiles</span>
+            </div>
+            <!-- Donor Directory Card Grid (Generic Anonymized IDs) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+              <!-- Anonymous Slot 1 -->
+              <div
+                class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+                <div class="flex items-start justify-between">
+                  <div class="flex items-center gap-space-sm">
+                    <div
+                      class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-secondary font-headline-sm font-bold">
+                      <span class="material-symbols-outlined text-primary">fingerprint</span>
+                    </div>
+                    <div class="flex flex-col">
+                      <span class="font-headline-sm text-headline-sm text-on-surface font-bold">Verified Donor
+                        #LL-0001</span>
+                      <span class="font-label-sm text-label-sm text-secondary">Registered Region: Metro Cluster A</span>
+                    </div>
+                  </div>
+                  <span
+                    class="px-2.5 py-1 rounded bg-on-primary-container text-primary font-headline-sm text-headline-sm font-bold">O+</span>
+                </div>
+                <div class="grid grid-cols-2 gap-2 bg-surface-container-low p-2 rounded-lg text-center">
+                  <div>
+                    <span class="font-label-sm text-label-sm text-secondary block">Cooldown</span>
+                    <span class="font-label-md text-label-md text-on-surface font-bold">0 Days Cooldown</span>
+                  </div>
+                  <div>
+                    <span class="font-label-sm text-label-sm text-secondary block">Eligibility</span>
+                    <span class="font-label-md text-label-md text-tertiary font-bold">Eligible Now</span>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between pt-2">
+                  <span class="font-label-sm text-label-sm text-secondary">Distance: 0.0 km</span>
+                  <a class="px-3 py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-bold hover:bg-primary transition-colors flex items-center gap-1"
+                    href="/donor-contact" rel="noopener noreferrer" target="_blank">
+                    <span class="material-symbols-outlined text-sm">lock</span>
+                    Request Secure Contact
+                  </a>
+                </div>
+              </div>
+              <!-- Anonymous Slot 2 -->
+              <div
+                class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+                <div class="flex items-start justify-between">
+                  <div class="flex items-center gap-space-sm">
+                    <div
+                      class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-secondary font-headline-sm font-bold">
+                      <span class="material-symbols-outlined text-primary">fingerprint</span>
+                    </div>
+                    <div class="flex flex-col">
+                      <span class="font-headline-sm text-headline-sm text-on-surface font-bold">Verified Donor
+                        #LL-0002</span>
+                      <span class="font-label-sm text-label-sm text-secondary">Registered Region: Metro Cluster B</span>
+                    </div>
+                  </div>
+                  <span
+                    class="px-2.5 py-1 rounded bg-on-primary-container text-primary font-headline-sm text-headline-sm font-bold">A+</span>
+                </div>
+                <div class="grid grid-cols-2 gap-2 bg-surface-container-low p-2 rounded-lg text-center">
+                  <div>
+                    <span class="font-label-sm text-label-sm text-secondary block">Cooldown</span>
+                    <span class="font-label-md text-label-md text-on-surface font-bold">0 Days Cooldown</span>
+                  </div>
+                  <div>
+                    <span class="font-label-sm text-label-sm text-secondary block">Eligibility</span>
+                    <span class="font-label-md text-label-md text-tertiary font-bold">Eligible Now</span>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between pt-2">
+                  <span class="font-label-sm text-label-sm text-secondary">Distance: 0.0 km</span>
+                  <a class="px-3 py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-bold hover:bg-primary transition-colors flex items-center gap-1"
+                    href="/donor-contact" rel="noopener noreferrer" target="_blank">
+                    <span class="material-symbols-outlined text-sm">lock</span>
+                    Request Secure Contact
+                  </a>
+                </div>
+              </div>
+              <!-- Anonymous Slot 3 -->
+              <div
+                class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+                <div class="flex items-start justify-between">
+                  <div class="flex items-center gap-space-sm">
+                    <div
+                      class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-secondary font-headline-sm font-bold">
+                      <span class="material-symbols-outlined text-primary">fingerprint</span>
+                    </div>
+                    <div class="flex flex-col">
+                      <span class="font-headline-sm text-headline-sm text-on-surface font-bold">Verified Donor
+                        #LL-0003</span>
+                      <span class="font-label-sm text-label-sm text-secondary">Registered Region: Metro Cluster C</span>
+                    </div>
+                  </div>
+                  <span
+                    class="px-2.5 py-1 rounded bg-on-primary-container text-primary font-headline-sm text-headline-sm font-bold">B-</span>
+                </div>
+                <div class="grid grid-cols-2 gap-2 bg-surface-container-low p-2 rounded-lg text-center">
+                  <div>
+                    <span class="font-label-sm text-label-sm text-secondary block">Cooldown</span>
+                    <span class="font-label-md text-label-md text-on-surface font-bold">0 Days Cooldown</span>
+                  </div>
+                  <div>
+                    <span class="font-label-sm text-label-sm text-secondary block">Eligibility</span>
+                    <span class="font-label-md text-label-md text-tertiary font-bold">Eligible Now</span>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between pt-2">
+                  <span class="font-label-sm text-label-sm text-secondary">Distance: 0.0 km</span>
+                  <a class="px-3 py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-bold hover:bg-primary transition-colors flex items-center gap-1"
+                    href="/donor-contact" rel="noopener noreferrer" target="_blank">
+                    <span class="material-symbols-outlined text-sm">lock</span>
+                    Request Secure Contact
+                  </a>
+                </div>
+              </div>
+            </div>
+            <!-- Realistic Registry Waiting State Notice -->
+            <div
+              class="p-space-md rounded-xl bg-surface-container flex flex-col md:flex-row items-center justify-between gap-space-sm mt-space-sm">
+              <div class="flex items-center gap-space-sm">
+                <span class="material-symbols-outlined text-primary text-xl">info</span>
+                <span class="font-body-sm text-body-sm text-on-surface">
+                  0 Active Listings in selected radius - Register to be the first donor in this cluster.
+                </span>
+              </div>
+              <a class="px-4 py-2 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-bold hover:bg-primary transition-colors whitespace-nowrap"
+                href="/register-donor" rel="noopener noreferrer" target="_blank">
+                Enroll This Sector
+              </a>
+            </div>
+          </div>
+          <!-- PATIENT-DONOR TRANSIT SUPPORT BANNER -->
+          <div
+            class="rounded-xl bg-inverse-surface text-surface-bright p-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md shadow-md">
+            <div class="flex items-center gap-space-md">
+              <div class="w-12 h-12 rounded-lg bg-secondary/40 flex items-center justify-center text-primary-fixed">
+                <span class="material-symbols-outlined text-2xl">local_shipping</span>
+              </div>
+              <div class="flex flex-col">
+                <h3 class="font-headline-sm text-headline-sm font-bold text-surface-bright">Patient &amp; Donor
+                  Cold-Chain Transit Support</h3>
+                <p class="font-body-sm text-body-sm text-surface-container-high">LifeLink coordinates with licensed
+                  ambulance fleets and cold-chain sample couriers for zero degradation.</p>
+              </div>
+            </div>
+            <a class="px-space-md py-3 rounded-lg bg-surface-bright text-inverse-surface font-label-lg text-label-lg font-bold hover:bg-surface-container-high transition-colors whitespace-nowrap flex items-center gap-2"
+              href="/transit-support" rel="noopener noreferrer" target="_blank">
+              <span class="material-symbols-outlined text-sm">navigation</span>
+              Request Transit Aid
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION 3: MEDICINE SAFETY & COUNTERFEIT REPORTING -->
+      <section class="w-full py-space-xl scroll-mt-28" id="medicine-safety">
+        <div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin flex flex-col gap-space-xl">
+          <!-- Section Header -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+            <div>
+              <span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Module 03 //
+                Pharmacovigilance &amp; Forensics</span>
+              <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Report Counterfeit, Spurious, or
+                Expired Medicine</h2>
+              <p class="font-body-sm text-body-sm text-secondary mt-1">Take immediate action against adulterated
+                pharmaceuticals and illicit label re-stamping. All complaints undergo forensic triage.</p>
+            </div>
+            <div
+              class="flex items-center gap-2 bg-on-primary-container px-3 py-1.5 rounded-lg text-primary font-label-md text-label-md">
+              <span class="material-symbols-outlined text-sm">csv</span>
+              <span>CDSCO &amp; IPC Reporting Protocol</span>
+            </div>
+          </div>
+          <!-- Zeroed Forensic Stats Ribbon -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-space-md">
+              <span
+                class="w-12 h-12 rounded-lg bg-surface-container text-primary flex items-center justify-center font-bold">
+                <span class="material-symbols-outlined">hourglass_empty</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-headline-md text-headline-md font-bold text-on-surface">0.0 Hours</span>
+                <span class="font-label-sm text-label-sm text-secondary">Average Forensic Triage</span>
+              </div>
+            </div>
+            <div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-space-md">
+              <span
+                class="w-12 h-12 rounded-lg bg-surface-container text-secondary flex items-center justify-center font-bold">
+                <span class="material-symbols-outlined">inventory_2</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-headline-md text-headline-md font-bold text-on-surface">0 Batches</span>
+                <span class="font-label-sm text-label-sm text-secondary">Under Investigation</span>
+              </div>
+            </div>
+            <div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-space-md">
+              <span
+                class="w-12 h-12 rounded-lg bg-tertiary-fixed text-tertiary flex items-center justify-center font-bold">
+                <span class="material-symbols-outlined">verified</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-headline-md text-headline-md font-bold text-tertiary">0 Grievances</span>
+                <span class="font-label-sm text-label-sm text-secondary">In Forensic Queue</span>
+              </div>
+            </div>
+          </div>
+          <!-- 5-STEP COMPLAINT FILING WIZARD & DOSSIER TRACKER BENTO -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+            <!-- Step 1 Wizard: Drug Identification (7 Cols) -->
+            <div
+              class="lg:col-span-7 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <span
+                    class="px-2.5 py-1 rounded bg-primary-container text-on-primary font-label-md text-label-md font-bold">Step
+                    1 of 5</span>
+                  <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Drug Identification Intake
+                  </h3>
+                </div>
+                <span class="font-label-sm text-label-sm text-secondary">Ref: Form IPC-41A</span>
+              </div>
+              <p class="font-body-sm text-body-sm text-secondary">
+                Provide the precise pharmaceutical identifiers transcribed on packaging foils, blister backs, or vial
+                labels.
+              </p>
+              <form class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-2" onsubmit="event.preventDefault();">
+                <div class="flex flex-col gap-1 sm:col-span-2">
+                  <label class="font-label-sm text-label-sm text-secondary font-semibold">Brand / Proprietary
+                    Name</label>
+                  <input
+                    class="w-full px-3 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container"
+                    placeholder="e.g. Paracetamol IV / Bortezomib Injection" type="text" />
+                </div>
+                <div class="flex flex-col gap-1">
+                  <label class="font-label-sm text-label-sm text-secondary font-semibold">Manufacturer Name (on
+                    pack)</label>
+                  <input
+                    class="w-full px-3 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container"
+                    placeholder="As stated on outer carton" type="text" />
+                </div>
+                <div class="flex flex-col gap-1">
+                  <label class="font-label-sm text-label-sm text-secondary font-semibold">Batch / Lot Number</label>
+                  <input
+                    class="w-full px-3 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container"
+                    placeholder="e.g. BTH-8829-X" type="text" />
+                </div>
+                <div class="flex flex-col gap-1">
+                  <label class="font-label-sm text-label-sm text-secondary font-semibold">Mfg Date (MM/YY)</label>
+                  <input
+                    class="w-full px-3 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container"
+                    placeholder="03/24" type="text" />
+                </div>
+                <div class="flex flex-col gap-1">
+                  <label class="font-label-sm text-label-sm text-secondary font-semibold">Expiry Date (MM/YY)</label>
+                  <input
+                    class="w-full px-3 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container"
+                    placeholder="02/27" type="text" />
+                </div>
+                <div class="flex flex-col gap-1 sm:col-span-2">
+                  <label class="font-label-sm text-label-sm text-secondary font-semibold">Formulation Type</label>
+                  <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+                    <label class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low cursor-pointer">
+                      <input checked="" class="accent-primary-container" name="formulation" type="radio" />
+                      <span class="font-label-sm text-label-sm text-on-surface">Oral Tablet</span>
+                    </label>
+                    <label class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low cursor-pointer">
+                      <input class="accent-primary-container" name="formulation" type="radio" />
+                      <span class="font-label-sm text-label-sm text-on-surface">Liquid / Syrup</span>
+                    </label>
+                    <label class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low cursor-pointer">
+                      <input class="accent-primary-container" name="formulation" type="radio" />
+                      <span class="font-label-sm text-label-sm text-on-surface">Injectable</span>
+                    </label>
+                    <label class="flex items-center gap-2 p-2 rounded-lg bg-surface-container-low cursor-pointer">
+                      <input class="accent-primary-container" name="formulation" type="radio" />
+                      <span class="font-label-sm text-label-sm text-on-surface">Biologic/IV</span>
+                    </label>
+                  </div>
+                </div>
+                <div class="sm:col-span-2 pt-2">
+                  <a class="w-full py-3 rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg font-bold transition-colors flex items-center justify-center gap-2"
+                    href="/report-medicine" rel="noopener noreferrer" target="_blank">
+                    <span>Proceed to Upload Proof &amp; Source (Step 2/5)</span>
+                    <span class="material-symbols-outlined text-base">arrow_forward</span>
+                  </a>
+                </div>
+              </form>
+            </div>
+            <!-- Right Side: Live Dossier Tracker & Investigation Pipeline (5 Cols) -->
+            <div class="lg:col-span-5 flex flex-col gap-space-md">
+              <!-- Dossier Case Tracker Form -->
+              <div
+                class="p-space-lg rounded-xl bg-inverse-surface text-inverse-on-surface shadow-md flex flex-col gap-space-sm">
+                <span class="font-label-sm text-label-sm text-primary-fixed font-bold uppercase tracking-wider">Live
+                  Forensic Dossier Tracker</span>
+                <h3 class="font-headline-sm text-headline-sm text-surface-bright font-bold">Track Active Grievance Token
+                </h3>
+                <p class="font-body-sm text-body-sm text-surface-container-high">Enter your 10-character encrypted
+                  grievance code issued during intake.</p>
+                <div class="flex gap-2 mt-2">
+                  <input
+                    class="w-full px-3 py-2.5 rounded-lg bg-secondary/40 text-surface-bright font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-fixed"
+                    placeholder="e.g. LL-MED-0000" type="text" value="LL-MED-0000" />
+                  <a class="px-4 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md font-bold hover:bg-primary transition-colors whitespace-nowrap flex items-center gap-1"
+                    href="/track-complaint" rel="noopener noreferrer" target="_blank">
+                    <span class="material-symbols-outlined text-sm">search</span>
+                    Track Status
+                  </a>
+                </div>
+                <!-- Zeroed Timeline State -->
+                <div class="mt-space-sm p-3 rounded-lg bg-secondary/20 flex flex-col gap-2">
+                  <div class="flex items-center justify-between text-surface-bright font-label-sm text-label-sm">
+                    <span>Token: LL-MED-0000</span>
+                    <span class="text-tertiary-fixed font-bold">System Ready for Verification</span>
+                  </div>
+                  <div class="w-full bg-secondary/50 h-1.5 rounded-full overflow-hidden">
+                    <div class="bg-tertiary-fixed h-full w-0"></div>
+                  </div>
+                  <span class="font-label-sm text-label-sm text-surface-dim">0 Grievances in queue • Standby for
+                    laboratory assignment</span>
+                </div>
+              </div>
+              <!-- 4 Signs of Illicit Medicine Guide -->
+              <div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-sm">
+                <h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">4 Signs of Illicit Medicine</h4>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-2">
+                  <div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+                    <div class="flex items-center gap-1.5 text-primary">
+                      <span class="material-symbols-outlined text-sm">qr_code_scanner</span>
+                      <span class="font-label-md text-label-md font-bold">QR Verification</span>
+                    </div>
+                    <p class="font-body-sm text-body-sm text-secondary">Check for unreadable, generic, or non-functional
+                      2D GS1 DataBar barcodes.</p>
+                  </div>
+                  <div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+                    <div class="flex items-center gap-1.5 text-primary">
+                      <span class="material-symbols-outlined text-sm">auto_awesome</span>
+                      <span class="font-label-md text-label-md font-bold">Hologram Sheen</span>
+                    </div>
+                    <p class="font-body-sm text-body-sm text-secondary">Counterfeits lack kinetic color shifts and crisp
+                      manufacturer micro-text.</p>
+                  </div>
+                  <div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+                    <div class="flex items-center gap-1.5 text-primary">
+                      <span class="material-symbols-outlined text-sm">broken_image</span>
+                      <span class="font-label-md text-label-md font-bold">Friability &amp; Powder</span>
+                    </div>
+                    <p class="font-body-sm text-body-sm text-secondary">Cracking tablets, uneven coloration, or
+                      excessive chalking inside blisters.</p>
+                  </div>
+                  <div class="p-2.5 rounded-lg bg-surface-container-low flex flex-col gap-1">
+                    <div class="flex items-center gap-1.5 text-primary">
+                      <span class="material-symbols-outlined text-sm">receipt_long</span>
+                      <span class="font-label-md text-label-md font-bold">Cash Memo Lack</span>
+                    </div>
+                    <p class="font-body-sm text-body-sm text-secondary">Vendors refusing to issue printed GST tax
+                      invoices with explicit batch listings.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- PATIENT SAFETY POISONING HELPLINE CALLOUT -->
+          <div
+            class="rounded-xl bg-error-container p-space-md flex flex-col sm:flex-row items-center justify-between gap-space-md">
+            <div class="flex items-center gap-space-sm">
+              <span class="material-symbols-outlined text-error text-3xl">emergency_home</span>
+              <div class="flex flex-col">
+                <span class="font-headline-sm text-headline-sm text-on-error-container font-bold">Emergency Adverse Drug
+                  Reaction (ADR) Warning</span>
+                <span class="font-body-sm text-body-sm text-on-error-container">Immediate Adverse Reaction Line:
+                  1800-180-3024 (Pharmacovigilance Programme of India)</span>
+              </div>
+            </div>
+            <a class="px-space-md py-2.5 rounded-lg bg-error text-on-error font-label-md text-label-md font-bold hover:opacity-90 transition-opacity whitespace-nowrap flex items-center gap-2"
+              href="tel:18001803024" rel="noopener noreferrer" target="_blank">
+              <span class="material-symbols-outlined text-base">call</span>
+              Call National PvPI
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- SECTION 4: BLOOD CANCER AWARENESS & STEM CELL HUB -->
+      <section class="w-full py-space-xl bg-surface-container-low scroll-mt-28" id="blood-cancer">
+        <div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin flex flex-col gap-space-xl">
+          <!-- Section Header -->
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-sm">
+            <div>
+              <span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Module 04 //
+                Cellular Oncology &amp; BMT</span>
+              <h2 class="font-headline-lg text-headline-lg text-on-surface font-bold">Empowerment Through Understanding:
+                Blood Cancers &amp; Stem Cell Donation</h2>
+              <p class="font-body-sm text-body-sm text-secondary mt-1">Blood cancers affect blood cells in the bone
+                marrow. Early diagnosis and genetic HLA typing save lives.</p>
+            </div>
+            <div
+              class="flex items-center gap-2 bg-on-primary-container px-3 py-1.5 rounded-lg text-primary font-label-md text-label-md">
+              <span class="material-symbols-outlined text-sm">hub</span>
+              <span>Accredited BMT Registry</span>
+            </div>
+          </div>
+          <!-- GLOBAL REGISTRY METRICS (ZEROED / NEUTRAL) -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-space-md">
+              <div
+                class="w-12 h-12 rounded-lg bg-surface-container text-primary flex items-center justify-center font-bold">
+                <span class="material-symbols-outlined">strikethrough_s</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline-md text-headline-md font-bold text-on-surface">0</span>
+                <span class="font-label-sm text-label-sm text-secondary">Pending Matches in Local Sector</span>
+              </div>
+            </div>
+            <div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-space-md">
+              <div
+                class="w-12 h-12 rounded-lg bg-surface-container text-tertiary flex items-center justify-center font-bold">
+                <span class="material-symbols-outlined">volunteer_activism</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline-md text-headline-md font-bold text-on-surface">0%</span>
+                <span class="font-label-sm text-label-sm text-secondary">Commercial Markup — Purely Humanitarian</span>
+              </div>
+            </div>
+            <div class="p-space-md rounded-xl bg-surface-container-lowest shadow-sm flex items-center gap-space-md">
+              <div
+                class="w-12 h-12 rounded-lg bg-surface-container text-secondary flex items-center justify-center font-bold">
+                <span class="material-symbols-outlined">pin</span>
+              </div>
+              <div class="flex flex-col">
+                <span class="font-headline-md text-headline-md font-bold text-on-surface">10/10</span>
+                <span class="font-label-sm text-label-sm text-secondary">HLA Match Standard Required</span>
+              </div>
+            </div>
+          </div>
+          <!-- CLINICAL BREAKDOWN OF CONDITIONS -->
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <!-- Condition 1: Leukemia -->
+            <div
+              class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="px-2.5 py-1 rounded bg-on-primary-container text-primary font-label-sm text-label-sm font-bold">White
+                    Blood Cells</span>
+                  <span class="font-label-sm text-label-sm text-secondary">Marrow Triage</span>
+                </div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Leukemia (ALL &amp; AML)</h3>
+                <p class="font-body-sm text-body-sm text-secondary">
+                  Rapid proliferation of abnormal blastic white blood cells in bone marrow preventing regular
+                  hematopoiesis.
+                </p>
+                <div class="pt-2 flex flex-col gap-1.5 font-label-sm text-label-sm text-secondary">
+                  <span class="font-semibold text-on-surface">Diagnostic Pipeline:</span>
+                  <span>• Complete Blood Count (CBC) with peripheral smear</span>
+                  <span>• Bone marrow aspiration &amp; biopsy</span>
+                  <span>• Multiparameter Flow cytometry</span>
+                </div>
+              </div>
+              <div class="p-2.5 rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface">
+                <span class="font-semibold">Therapeutic Lines:</span> Targeted Chemotherapy, Tyrosine Kinase Inhibitors,
+                Allogeneic BMT.
+              </div>
+            </div>
+            <!-- Condition 2: Lymphoma -->
+            <div
+              class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="px-2.5 py-1 rounded bg-surface-container text-secondary font-label-sm text-label-sm font-bold">Lymphatic
+                    System</span>
+                  <span class="font-label-sm text-label-sm text-secondary">Nodal Triage</span>
+                </div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Lymphoma (HL &amp; NHL)</h3>
+                <p class="font-body-sm text-body-sm text-secondary">
+                  Malignancies originating in lymphocytes circulating through lymph nodes, spleen, and vascular
+                  pathways.
+                </p>
+                <div class="pt-2 flex flex-col gap-1.5 font-label-sm text-label-sm text-secondary">
+                  <span class="font-semibold text-on-surface">Diagnostic Pipeline:</span>
+                  <span>• Excisional lymph node biopsy</span>
+                  <span>• Whole-body PET-CT Staging</span>
+                  <span>• Immunohistochemistry (IHC) profiling</span>
+                </div>
+              </div>
+              <div class="p-2.5 rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface">
+                <span class="font-semibold">Therapeutic Lines:</span> Immunochemotherapy (R-CHOP), CAR-T Cell Infusion,
+                Autologous SCT.
+              </div>
+            </div>
+            <!-- Condition 3: Multiple Myeloma -->
+            <div
+              class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col justify-between gap-space-md">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="px-2.5 py-1 rounded bg-surface-container text-secondary font-label-sm text-label-sm font-bold">Plasma
+                    Cells</span>
+                  <span class="font-label-sm text-label-sm text-secondary">Protein Triage</span>
+                </div>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Multiple Myeloma</h3>
+                <p class="font-body-sm text-body-sm text-secondary">
+                  Cancer of plasma cells producing anomalous monoclonal paraproteins (M proteins) causing bone erosion
+                  and anemia.
+                </p>
+                <div class="pt-2 flex flex-col gap-1.5 font-label-sm text-label-sm text-secondary">
+                  <span class="font-semibold text-on-surface">Diagnostic Pipeline:</span>
+                  <span>• Serum Free Light Chain (sFLC) Assay</span>
+                  <span>• Serum Protein Electrophoresis (SPEP)</span>
+                  <span>• Low-dose Whole Body CT / Marrow FISH</span>
+                </div>
+              </div>
+              <div class="p-2.5 rounded-lg bg-surface-container-low font-label-sm text-label-sm text-on-surface">
+                <span class="font-semibold">Therapeutic Lines:</span> Proteasome Inhibitors, Monoclonal Antibodies,
+                Tandem HDT-ASCT.
+              </div>
+            </div>
+          </div>
+          <!-- 4-STEP STEM CELL DONATION PROCESS & HLA PROTOCOL -->
+          <div
+            class="bg-surface-container-lowest p-space-lg lg:p-space-xl rounded-xl shadow-sm flex flex-col gap-space-lg">
+            <div>
+              <span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">The Apheresis
+                Pathway</span>
+              <h3 class="font-headline-md text-headline-md text-on-surface font-bold">4 Steps of Peripheral Blood Stem
+                Cell (PBSC) Donation</h3>
+              <p class="font-body-sm text-body-sm text-secondary mt-1">90% of all modern donations require NO surgery.
+                Cells are collected through non-invasive apheresis identical to platelet donation.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+              <div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+                <span class="font-headline-lg text-headline-lg text-primary font-bold">01</span>
+                <h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Cheek Swab</h4>
+                <p class="font-body-sm text-body-sm text-secondary">Register with a 3-minute sterile inner cheek swab
+                  kit delivered and collected from your address.</p>
+              </div>
+              <div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+                <span class="font-headline-lg text-headline-lg text-primary font-bold">02</span>
+                <h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Confidential Listing</h4>
+                <p class="font-body-sm text-body-sm text-secondary">HLA typing data (A, B, C, DRB1, DQB1) uploaded to
+                  the anonymized national stem cell registry.</p>
+              </div>
+              <div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+                <span class="font-headline-lg text-headline-lg text-primary font-bold">03</span>
+                <h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">PBSC Collection</h4>
+                <p class="font-body-sm text-body-sm text-secondary">A simple 3-4 hour outpatient apheresis procedure.
+                  Blood is drawn from one arm, cells filtered, and returned.</p>
+              </div>
+              <div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-2">
+                <span class="font-headline-lg text-headline-lg text-primary font-bold">04</span>
+                <h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Life Restored</h4>
+                <p class="font-body-sm text-body-sm text-secondary">Your regenerative cells regenerate within 48-72
+                  hours while directly granting a curative chance to a patient.</p>
+              </div>
+            </div>
+            <!-- Myths vs Facts Clinical Table -->
+            <div class="p-space-md rounded-xl bg-on-primary-container/40 flex flex-col gap-space-sm">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-primary">fact_check</span>
+                <h4 class="font-headline-sm text-headline-sm text-primary font-bold">Medical Fact Verification: Stem
+                  Cell Myths Debunked</h4>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-space-sm text-on-surface">
+                <div class="p-3 bg-surface-container-lowest rounded-lg">
+                  <span class="font-label-sm text-label-sm text-error font-bold block">MYTH: It requires invasive spinal
+                    cord surgery.</span>
+                  <p class="font-body-sm text-body-sm text-secondary mt-1"><strong>FACT:</strong> Stem cells are
+                    mobilized into the bloodstream using G-CSF injections and collected painlessly via automated
+                    apheresis.</p>
+                </div>
+                <div class="p-3 bg-surface-container-lowest rounded-lg">
+                  <span class="font-label-sm text-label-sm text-error font-bold block">MYTH: Donating weakens the immune
+                    system permanently.</span>
+                  <p class="font-body-sm text-body-sm text-secondary mt-1"><strong>FACT:</strong> The human marrow
+                    naturally replenishes donated hematopoetic stem cells entirely within 3 to 4 weeks.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- SPECIALIST INQUIRY FORM & ACCREDITED BMT CENTRES -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-start">
+            <!-- Specialist Inquiry Form (7 Cols) -->
+            <div
+              class="lg:col-span-7 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+              <div>
+                <span class="font-label-sm text-label-sm text-primary font-bold uppercase tracking-wider">Patient
+                  Support &amp; Clinical Liaison</span>
+                <h3 class="font-headline-sm text-headline-sm text-on-surface font-bold">Consult a
+                  Hematologist-Oncologist / Patient Navigator</h3>
+                <p class="font-body-sm text-body-sm text-secondary mt-1">Dedicated navigators help coordinate HLA
+                  typings, international donor registry searches, and institutional grants.</p>
+              </div>
+              <form class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-2" onsubmit="event.preventDefault();">
+                <div class="flex flex-col gap-1">
+                  <label class="font-label-sm text-label-sm text-secondary font-semibold">Attendant / Clinical
+                    Representative</label>
+                  <input
+                    class="w-full px-3 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container"
+                    placeholder="Authorized Attendant Role" type="text" />
+                </div>
+                <div class="flex flex-col gap-1">
+                  <label class="font-label-sm text-label-sm text-secondary font-semibold">Contact Email or
+                    Hotline</label>
+                  <input
+                    class="w-full px-3 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container"
+                    placeholder="contact@hospital.org" type="email" />
+                </div>
+                <div class="flex flex-col gap-1 sm:col-span-2">
+                  <label class="font-label-sm text-label-sm text-secondary font-semibold">Diagnosed Hematologic
+                    Condition</label>
+                  <select
+                    class="w-full px-3 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container">
+                    <option>Acute Myeloid Leukemia (AML)</option>
+                    <option>Acute Lymphoblastic Leukemia (ALL)</option>
+                    <option>Hodgkin / Non-Hodgkin Lymphoma</option>
+                    <option>Multiple Myeloma</option>
+                    <option>Aplastic Anemia / Bone Marrow Failure</option>
+                    <option>Thalassemia Major / Sickle Cell Disease</option>
+                  </select>
+                </div>
+                <div class="flex flex-col gap-1 sm:col-span-2">
+                  <label class="font-label-sm text-label-sm text-secondary font-semibold">Clinical Summary &amp;
+                    Treatment Center</label>
+                  <textarea
+                    class="w-full px-3 py-2.5 rounded-lg bg-surface-container-low text-on-surface font-body-sm text-body-sm focus:outline-none focus:ring-2 focus:ring-primary-container"
+                    placeholder="Provide current staging, treating institution, and HLA typing status if completed"
+                    rows="3"></textarea>
+                </div>
+                <div class="sm:col-span-2 pt-2">
+                  <a class="w-full py-3 rounded-lg bg-inverse-surface hover:bg-secondary text-surface-bright font-label-lg text-label-lg font-bold transition-colors flex items-center justify-center gap-2"
+                    href="/patient-support" rel="noopener noreferrer" target="_blank">
+                    <span class="material-symbols-outlined text-base">outgoing_mail</span>
+                    <span>Request Clinical Liaison Review</span>
+                  </a>
+                </div>
+              </form>
+            </div>
+            <!-- Accredited BMT Centers Directory (5 Cols) -->
+            <div
+              class="lg:col-span-5 bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md">
+              <div class="flex items-center justify-between">
+                <h4 class="font-headline-sm text-headline-sm text-on-surface font-bold">Accredited BMT Centers</h4>
+                <span class="font-label-sm text-label-sm text-tertiary font-bold">Verified Facilities</span>
+              </div>
+              <div class="flex flex-col gap-space-sm">
+                <div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+                  <div class="flex items-center justify-between">
+                    <span class="font-headline-sm text-headline-sm text-on-surface font-bold">All India Institute of
+                      Medical Sciences</span>
+                    <span
+                      class="px-2 py-0.5 rounded bg-surface-container text-secondary font-label-sm text-label-sm">North
+                      Grid</span>
+                  </div>
+                  <span class="font-body-sm text-body-sm text-secondary">Department of Medical Oncology &amp; Stem Cell
+                    Facility • New Delhi</span>
+                  <span class="font-label-sm text-label-sm text-primary font-semibold">Active Standby: 0 Transplants
+                    Queued</span>
+                </div>
+                <div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+                  <div class="flex items-center justify-between">
+                    <span class="font-headline-sm text-headline-sm text-on-surface font-bold">Tata Memorial Hospital
+                      (ACTREC)</span>
+                    <span
+                      class="px-2 py-0.5 rounded bg-surface-container text-secondary font-label-sm text-label-sm">West
+                      Grid</span>
+                  </div>
+                  <span class="font-body-sm text-body-sm text-secondary">Bone Marrow Transplant Unit &amp;
+                    Cryo-Repository • Mumbai</span>
+                  <span class="font-label-sm text-label-sm text-primary font-semibold">Active Standby: 0 Transplants
+                    Queued</span>
+                </div>
+                <div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-1">
+                  <div class="flex items-center justify-between">
+                    <span class="font-headline-sm text-headline-sm text-on-surface font-bold">Christian Medical College
+                      (CMC)</span>
+                    <span
+                      class="px-2 py-0.5 rounded bg-surface-container text-secondary font-label-sm text-label-sm">South
+                      Grid</span>
+                  </div>
+                  <span class="font-body-sm text-body-sm text-secondary">Department of Haematology &amp; BMT Center •
+                    Vellore</span>
+                  <span class="font-label-sm text-label-sm text-primary font-semibold">Active Standby: 0 Transplants
+                    Queued</span>
+                </div>
+              </div>
+              <div
+                class="p-3 rounded-lg bg-surface-container flex items-center justify-between text-secondary font-label-sm text-label-sm">
+                <span>Direct BMT Institutional Desk:</span>
+                <span class="font-bold text-on-surface">cbdr@lifelink.health.org</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <script>
+      function selectBloodGroup(group) {
+        const data = {
+          'O-': {
+            name: 'O Negative (O-)',
+            desc: 'Universal Red Cell Donor. Essential for emergency surgical units prior to cross-matching.',
+            donate: 'All Groups (Universal Red Cell Donor: O-, O+, A-, A+, B-, B+, AB-, AB+)',
+            receive: 'O- Only (Strict match required to prevent acute hemolytic transfusion reaction)'
+          },
+          'O+': {
+            name: 'O Positive (O+)',
+            desc: 'Most common blood group. High demand in emergency care and trauma resuscitations.',
+            donate: 'O+, A+, B+, AB+',
+            receive: 'O+, O-'
+          },
+          'A-': {
+            name: 'A Negative (A-)',
+            desc: 'Important for platelet and whole blood transfusions for Rh-negative recipients.',
+            donate: 'A-, A+, AB-, AB+',
+            receive: 'A-, O-'
+          },
+          'A+': {
+            name: 'A Positive (A+)',
+            desc: 'Widely used in surgical interventions and oncology support transfusions.',
+            donate: 'A+, AB+',
+            receive: 'A+, A-, O+, O-'
+          },
+          'B-': {
+            name: 'B Negative (B-)',
+            desc: 'Rare blood type; critical to maintain baseline units in local hospital repositories.',
+            donate: 'B-, B+, AB-, AB+',
+            receive: 'B-, O-'
+          },
+          'B+': {
+            name: 'B Positive (B+)',
+            desc: 'High demand across metropolitan clusters for emergency medical reserves.',
+            donate: 'B+, AB+',
+            receive: 'B+, B-, O+, O-'
+          },
+          'AB-': {
+            name: 'AB Negative (AB-)',
+            desc: 'Universal plasma donor; rarest blood group in the standard national registry.',
+            donate: 'AB-, AB+',
+            receive: 'AB-, A-, B-, O-'
+          },
+          'AB+': {
+            name: 'AB Positive (AB+)',
+            desc: 'Universal Red Cell Recipient. Can accept red blood cells from any blood type safely.',
+            donate: 'AB+ Only',
+            receive: 'All Groups (Universal Recipient: O-, O+, A-, A+, B-, B+, AB-, AB+)'
+          }
+        };
+
+        const target = data[group];
+        if (!target) return;
+
+        document.getElementById('selected-bg-title').innerText = target.name;
+        document.getElementById('selected-bg-desc').innerText = target.desc;
+        document.getElementById('can-donate-text').innerText = target.donate;
+        document.getElementById('can-receive-text').innerText = target.receive;
+
+        const buttons = document.querySelectorAll('#bg-selector-grid .bg-btn');
+        buttons.forEach(btn => {
+          if (btn.innerText.trim() === group) {
+            btn.className = 'bg-btn px-4 py-3 rounded-lg bg-primary-container text-on-primary font-headline-sm text-headline-sm font-bold shadow-sm transition-all text-center';
+          } else {
+            btn.className = 'bg-btn px-4 py-3 rounded-lg bg-surface-container text-on-surface font-headline-sm text-headline-sm font-bold hover:bg-surface-container-high transition-all text-center';
+          }
+        });
+      }
+    </script>
+  </main>
+  <!-- THEME CUSTOMIZATION MODAL -->
+  <div aria-labelledby="theme-modal-title" aria-modal="true"
+    class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm"
+    id="theme-customizer-modal" role="dialog">
+    <div
+      class="ll-modal-surface w-full max-w-4xl max-h-[90vh] rounded-2xl shadow-2xl overflow-hidden flex flex-col border border-slate-200">
+      <!-- Modal Header -->
+      <div class="px-6 py-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+        <div class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-lg bg-red-50 text-red-600 flex items-center justify-center">
+            <span class="material-symbols-outlined">palette</span>
+          </span>
+          <div>
+            <h2 class="font-headline-sm text-lg font-bold text-slate-900" id="theme-modal-title">Customize Portal Theme
+            </h2>
+            <p class="text-xs ll-modal-muted">Choose a ready-made preset or fine-tune individual colours in real time.
+            </p>
+          </div>
+        </div>
+        <button aria-label="Close theme customizer"
+          class="p-2 rounded-lg text-slate-500 hover:bg-slate-200/70 hover:text-slate-900 transition-colors cursor-pointer"
+          id="close-theme-modal-btn" type="button">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+      <!-- Modal Body -->
+      <div class="p-6 overflow-y-auto flex flex-col gap-6">
+        <!-- Ready-Made Themes -->
+        <div>
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-slate-700">Ready-Made Themes</h3>
+            <span class="text-xs ll-modal-muted">Click any preset to apply instantly</span>
+          </div>
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3" id="theme-presets-grid"></div>
+        </div>
+        <!-- 8 Colour Controls + Live Preview -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+          <!-- 8 Independent Colour Controls -->
+          <div class="lg:col-span-7">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-slate-700 mb-3">Custom Colour Controls</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="theme-color-controls"></div>
+          </div>
+          <!-- Compact Live Preview -->
+          <div class="lg:col-span-5 flex flex-col gap-2">
+            <h3 class="text-sm font-bold uppercase tracking-wider text-slate-700">Live Preview</h3>
+            <div class="rounded-xl border border-slate-200 overflow-hidden shadow-sm transition-colors"
+              id="theme-live-preview" style="background-color: var(--ll-bg); color: var(--ll-text);">
+              <!-- Mini Navbar -->
+              <div class="px-3 py-2.5 flex items-center justify-between border-b border-slate-200/60"
+                style="background-color: var(--ll-navbar);">
+                <div class="flex items-center gap-1.5">
+                  <span class="w-4 h-4 rounded flex items-center justify-center text-[10px] font-bold text-white"
+                    style="background-color: var(--ll-primary);">+</span>
+                  <span class="text-xs font-bold" style="color: var(--ll-text);">LifeLink</span>
+                </div>
+                <span class="px-2 py-0.5 rounded text-[10px] font-semibold text-white"
+                  style="background-color: var(--ll-btn);">Urgent</span>
+              </div>
+              <!-- Mini Body -->
+              <div class="p-3.5 flex flex-col gap-2.5">
+                <div class="p-3 rounded-lg shadow-sm border border-slate-200/50"
+                  style="background-color: var(--ll-card);">
+                  <span class="text-[10px] font-bold uppercase tracking-wider"
+                    style="color: var(--ll-primary);">National Dispatch</span>
+                  <h4 class="text-sm font-bold mt-0.5" style="color: var(--ll-text);">Verified Donor Network</h4>
+                  <p class="text-[11px] mt-1 leading-relaxed" style="color: var(--ll-secondary);">Real-time coordination
+                    for blood, platelets &amp; stem cell support.</p>
+                  <div class="mt-2.5 flex items-center gap-2">
+                    <span class="px-2.5 py-1 rounded text-[11px] font-semibold text-white"
+                      style="background-color: var(--ll-btn);">Find Donor</span>
+                    <span class="px-2.5 py-1 rounded text-[11px] font-semibold"
+                      style="background-color: var(--ll-accent); color: var(--ll-primary);">Learn More</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Modal Footer -->
+      <div class="px-6 py-4 border-t border-slate-200 bg-slate-50 flex flex-wrap items-center justify-between gap-3">
+        <button
+          class="px-4 py-2 rounded-lg border border-slate-300 text-slate-700 hover:bg-slate-200/70 text-sm font-semibold transition-colors flex items-center gap-1.5 cursor-pointer"
+          id="reset-theme-btn" type="button">
+          <span class="material-symbols-outlined text-base">restart_alt</span>
+          Reset to Default
+        </button>
+        <button
+          class="px-5 py-2 rounded-lg bg-red-600 hover:bg-red-700 text-white text-sm font-bold shadow-sm transition-colors flex items-center gap-1.5 cursor-pointer"
+          id="save-theme-btn" type="button">
+          <span class="material-symbols-outlined text-base">check_circle</span>
+          Apply &amp; Save Theme
+        </button>
+      </div>
+    </div>
+  </div>
+  <!-- Confirmation Toast -->
+  <div
+    class="fixed bottom-6 right-6 z-[110] hidden items-center gap-2 px-4 py-3 rounded-xl bg-slate-900 text-white text-sm font-semibold shadow-xl"
+    id="theme-toast">
+    <span class="material-symbols-outlined text-emerald-400 text-lg">check_circle</span>
+    <span id="theme-toast-msg">Theme saved successfully.</span>
+  </div>
+  <script>
+    (function () {
+      const STORAGE_KEY = 'lifelink_custom_theme_v1';
+
+      const PRESETS = [
+        {
+          id: 'healthcare-blue',
+          name: 'Healthcare Blue',
+          desc: 'Professional & trustworthy',
+          colors: { primary: '#1D4ED8', secondary: '#0F172A', bg: '#F8FAFC', text: '#0F172A', btn: '#1D4ED8', navbar: '#FFFFFF', card: '#FFFFFF', accent: '#EFF6FF' }
+        },
+        {
+          id: 'lifelink-red',
+          name: 'LifeLink Red',
+          desc: 'Blood donation inspired',
+          colors: { primary: '#D92332', secondary: '#142B45', bg: '#FFFFFF', text: '#142B45', btn: '#D92332', navbar: '#FFFFFF', card: '#FFFFFF', accent: '#FFF0F1' }
+        },
+        {
+          id: 'nature-green',
+          name: 'Nature Green',
+          desc: 'Fresh & calming',
+          colors: { primary: '#15803D', secondary: '#14532D', bg: '#F7FEE7', text: '#14532D', btn: '#15803D', navbar: '#FFFFFF', card: '#FFFFFF', accent: '#DCFCE7' }
+        },
+        {
+          id: 'royal-purple',
+          name: 'Royal Purple',
+          desc: 'Modern & premium',
+          colors: { primary: '#7E22CE', secondary: '#3B0764', bg: '#FAF5FF', text: '#1E1B4B', btn: '#7E22CE', navbar: '#FFFFFF', card: '#FFFFFF', accent: '#F3E8FF' }
+        },
+        {
+          id: 'ocean-teal',
+          name: 'Ocean Teal',
+          desc: 'Clean & peaceful',
+          colors: { primary: '#0D9488', secondary: '#134E4A', bg: '#F0FDFA', text: '#134E4A', btn: '#0D9488', navbar: '#FFFFFF', card: '#FFFFFF', accent: '#CCFBF1' }
+        },
+        {
+          id: 'dark-mode',
+          name: 'Dark Mode',
+          desc: 'Comfortable dark interface',
+          colors: { primary: '#EF4444', secondary: '#94A3B8', bg: '#0F172A', text: '#F8FAFC', btn: '#EF4444', navbar: '#1E293B', card: '#1E293B', accent: '#334155' }
+        },
+        {
+          id: 'light-mode',
+          name: 'Light Mode',
+          desc: 'Clean white interface',
+          colors: { primary: '#2563EB', secondary: '#334155', bg: '#FFFFFF', text: '#0F172A', btn: '#2563EB', navbar: '#FFFFFF', card: '#F8FAFC', accent: '#E2E8F0' }
+        }
+      ];
+
+      const DEFAULT_COLORS = { ...PRESETS[1].colors };
+
+      const CONTROL_DEFS = [
+        { key: 'primary', label: 'Primary Colour' },
+        { key: 'secondary', label: 'Secondary Colour' },
+        { key: 'bg', label: 'Background Colour' },
+        { key: 'text', label: 'Text Colour' },
+        { key: 'btn', label: 'Button Colour' },
+        { key: 'navbar', label: 'Navbar Colour' },
+        { key: 'card', label: 'Card Colour' },
+        { key: 'accent', label: 'Accent Colour' }
+      ];
+
+      let currentColors = { ...DEFAULT_COLORS };
+
+      function applyColorsToDOM(colors, enableOverride = true) {
+        const root = document.documentElement;
+        root.style.setProperty('--ll-primary', colors.primary);
+        root.style.setProperty('--ll-secondary', colors.secondary);
+        root.style.setProperty('--ll-bg', colors.bg);
+        root.style.setProperty('--ll-text', colors.text);
+        root.style.setProperty('--ll-btn', colors.btn);
+        root.style.setProperty('--ll-navbar', colors.navbar);
+        root.style.setProperty('--ll-card', colors.card);
+        root.style.setProperty('--ll-accent', colors.accent);
+
+        if (enableOverride) {
+          document.body.classList.add('ll-custom-theme');
+        } else {
+          document.body.classList.remove('ll-custom-theme');
+        }
+      }
+
+      function syncControlsUI() {
+        CONTROL_DEFS.forEach(({ key }) => {
+          const picker = document.getElementById(`ll-picker-${key}`);
+          const hex = document.getElementById(`ll-hex-${key}`);
+          if (picker) picker.value = currentColors[key];
+          if (hex) hex.value = currentColors[key].toUpperCase();
+        });
+      }
+
+      function renderPresets() {
+        const grid = document.getElementById('theme-presets-grid');
+        if (!grid) return;
+        grid.innerHTML = PRESETS.map(preset => `
+        <button type="button" data-preset="${preset.id}" class="text-left p-3 rounded-xl border border-slate-200 hover:border-slate-400 hover:shadow-sm transition-all bg-white cursor-pointer flex flex-col gap-2">
+          <div class="flex items-center gap-1">
+            <span class="w-4 h-4 rounded-full border border-black/10" style="background:${preset.colors.primary}"></span>
+            <span class="w-4 h-4 rounded-full border border-black/10" style="background:${preset.colors.secondary}"></span>
+            <span class="w-4 h-4 rounded-full border border-black/10" style="background:${preset.colors.bg}"></span>
+            <span class="w-4 h-4 rounded-full border border-black/10" style="background:${preset.colors.accent}"></span>
+          </div>
+          <div>
+            <div class="text-xs font-bold text-slate-900">${preset.name}</div>
+            <div class="text-[11px] text-slate-500">${preset.desc}</div>
+          </div>
+        </button>
+      `).join('');
+
+        grid.querySelectorAll('button[data-preset]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const found = PRESETS.find(p => p.id === btn.dataset.preset);
+            if (!found) return;
+            currentColors = { ...found.colors };
+            applyColorsToDOM(currentColors, true);
+            syncControlsUI();
+          });
+        });
+      }
+
+      function renderColorControls() {
+        const container = document.getElementById('theme-color-controls');
+        if (!container) return;
+        container.innerHTML = CONTROL_DEFS.map(({ key, label }) => `
+        <div class="flex items-center justify-between p-2.5 rounded-lg border border-slate-200 bg-slate-50/70">
+          <label for="ll-picker-${key}" class="text-xs font-semibold text-slate-700">${label}</label>
+          <div class="flex items-center gap-2">
+            <input id="ll-picker-${key}" type="color" value="${currentColors[key]}" class="w-7 h-7 rounded cursor-pointer border border-slate-300 p-0 bg-transparent">
+            <input id="ll-hex-${key}" type="text" value="${currentColors[key].toUpperCase()}" maxlength="7" class="w-20 px-2 py-1 text-xs font-mono uppercase rounded border border-slate-300 bg-white text-slate-800 focus:outline-none focus:ring-2 focus:ring-red-500">
+          </div>
+        </div>
+      `).join('');
+
+        CONTROL_DEFS.forEach(({ key }) => {
+          const picker = document.getElementById(`ll-picker-${key}`);
+          const hex = document.getElementById(`ll-hex-${key}`);
+
+          picker.addEventListener('input', (e) => {
+            const val = e.target.value.toUpperCase();
+            currentColors[key] = val;
+            hex.value = val;
+            applyColorsToDOM(currentColors, true);
+          });
+
+          hex.addEventListener('input', (e) => {
+            let val = e.target.value.trim();
+            if (!val.startsWith('#')) val = '#' + val;
+            if (/^#[0-9A-Fa-f]{6}$/.test(val)) {
+              currentColors[key] = val.toUpperCase();
+              picker.value = val;
+              applyColorsToDOM(currentColors, true);
+            }
+          });
+        });
+      }
+
+      function showToast(message) {
+        const toast = document.getElementById('theme-toast');
+        const msg = document.getElementById('theme-toast-msg');
+        if (!toast || !msg) return;
+        msg.textContent = message;
+        toast.classList.remove('hidden');
+        toast.classList.add('flex');
+        setTimeout(() => {
+          toast.classList.add('hidden');
+          toast.classList.remove('flex');
+        }, 2800);
+      }
+
+      const modal = document.getElementById('theme-customizer-modal');
+      const openBtn = document.getElementById('open-theme-modal-btn');
+      const closeBtn = document.getElementById('close-theme-modal-btn');
+      const saveBtn = document.getElementById('save-theme-btn');
+      const resetBtn = document.getElementById('reset-theme-btn');
+
+      function openModal() {
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeModal() {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      openBtn?.addEventListener('click', openModal);
+      closeBtn?.addEventListener('click', closeModal);
+      modal?.addEventListener('click', (e) => {
+        if (e.target === modal) closeModal();
+      });
+
+      saveBtn?.addEventListener('click', () => {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(currentColors));
+        applyColorsToDOM(currentColors, true);
+        closeModal();
+        showToast('Theme applied & saved to your browser.');
+      });
+
+      resetBtn?.addEventListener('click', () => {
+        localStorage.removeItem(STORAGE_KEY);
+        currentColors = { ...DEFAULT_COLORS };
+        applyColorsToDOM(currentColors, false);
+        syncControlsUI();
+        showToast('Theme reset to LifeLink Red default.');
+      });
+
+      // Initialize on page load
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          currentColors = { ...DEFAULT_COLORS, ...parsed };
+          applyColorsToDOM(currentColors, true);
+        }
+      } catch (e) { }
+
+      renderPresets();
+      renderColorControls();
+    })();
+  </script>
+  <footer class="w-full bg-inverse-surface text-inverse-on-surface pt-space-xl pb-space-lg">
+    <div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter pb-space-xl">
+        <div class="md:col-span-2 flex flex-col gap-space-sm">
+          <div class="flex items-center gap-space-sm"><span
+              class="flex items-center justify-center w-8 h-8 rounded-lg bg-primary-container text-on-primary"><span
+                class="material-symbols-outlined text-base">bloodtype</span></span><span
+              class="font-headline-sm text-headline-sm text-surface-bright font-bold">LifeLink Logistics</span></div>
+          <p class="font-body-sm text-body-sm text-surface-container-high max-w-md">LifeLink operates as a
+            mission-critical organ delivery and emergency blood donation registry network, providing zero-latency
+            coordination between accredited medical centres, vetted donors, and patient transport units.</p>
+          <div class="flex items-center gap-space-sm text-surface-container-high font-label-md text-label-md"><span
+              class="material-symbols-outlined text-tertiary-fixed text-base">verified_user</span><span>24/7 National
+              Dispatch &amp; Rapid Donor Verification</span></div>
+        </div>
+        <div class="flex flex-col gap-space-sm">
+          <h4 class="font-label-lg text-label-lg text-surface-bright font-semibold uppercase tracking-wider">Clinical
+            Framework</h4>
+          <ul class="flex flex-col gap-space-xs font-body-sm text-body-sm text-surface-container-high">
+            <li><a class="hover:text-surface-bright transition-colors" href="#">NBTC Guidelines Compliance</a></li>
+            <li><a class="hover:text-surface-bright transition-colors" href="#">CDSCO Diagnostic Verification</a></li>
+            <li><a class="hover:text-surface-bright transition-colors" href="#">Hemovigilance Monitoring Protocol</a>
+            </li>
+            <li><a class="hover:text-surface-bright transition-colors" href="#">Cryopreservation Chain Standards</a>
+            </li>
+          </ul>
+        </div>
+        <div class="flex flex-col gap-space-sm">
+          <h4 class="font-label-lg text-label-lg text-surface-bright font-semibold uppercase tracking-wider">Regulatory
+            Hotlines</h4>
+          <div class="flex flex-col gap-space-xs font-body-sm text-body-sm text-surface-container-high">
+            <div class="flex flex-col"><span class="font-label-sm text-label-sm text-surface-dim">Direct Medical
+                Emergency</span><span class="font-bold text-primary-fixed">1800-LIFELINK (Toll Free)</span></div>
+            <div class="flex flex-col"><span class="font-label-sm text-label-sm text-surface-dim">Central Blood
+                Registry</span><span class="font-medium text-surface-container-high">support@lifelink.health.org</span>
+            </div>
+            <div class="flex items-center gap-space-xs mt-space-xs"><span
+                class="w-2 h-2 rounded-full bg-tertiary-fixed"></span><span
+                class="font-label-sm text-label-sm text-tertiary-fixed">CDSCO Certified Platform</span></div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="pt-space-lg flex flex-col md:flex-row items-center justify-between gap-space-md font-label-sm text-label-sm text-surface-container-high">
+        <p>© 2025 LifeLink Health Grid. All clinical protocols governed by CDSCO &amp; National Blood Transfusion
+          Council (NBTC) regulations.</p>
+        <div class="flex items-center gap-space-lg"><a class="hover:text-surface-bright transition-colors"
+            href="#">Regulatory Disclosures</a><a class="hover:text-surface-bright transition-colors" href="#">Privacy
+            Framework</a><a class="hover:text-surface-bright transition-colors" href="#">Clinical Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>
